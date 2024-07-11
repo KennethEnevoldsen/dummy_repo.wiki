@@ -1,1 +1,1 @@
-This a footer
+et eksempel på en wiki.
